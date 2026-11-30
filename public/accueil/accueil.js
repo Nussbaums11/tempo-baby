@@ -446,8 +446,8 @@ const MOTS = [["la crèche", 18, 22, "--surface"], ["la poussette", 36, 16, "--c
   ["la mutuelle", 54, 18, "--rdv-bg", 1], ["la préparation", 24, 46, "--choix-bg", 1], ["les rendez-vous", 82, 44, "--repas-bg", 1], ["la CAF", 60, 84, "--sante-bg"],
   ["le projet de naissance", 66, 74, "--surface", 1], ["le lit", 90, 90, "--surface", 1]];
 const ouv = { minuteurs: [], actif: false };
-// Sur la planche, l'ouverture se rejoue à chaque chargement ; sur le vrai site, une fois par visite (passer à true).
-const UNE_FOIS_PAR_VISITE = false;
+// Sur la planche, l'ouverture se rejoue à chaque chargement ; sur le vrai site, une fois par visite (passé à true le 30/11/2026).
+const UNE_FOIS_PAR_VISITE = true;
 const reduitOuv = matchMedia("(prefers-reduced-motion: reduce)").matches;
 function montrerTete() { const t = document.querySelector(".s-tete"); t.classList.add("immediat"); t.classList.remove("intro"); requestAnimationFrame(() => requestAnimationFrame(() => t.classList.remove("immediat"))); }
 function finOuverture(garder) {
