@@ -4,3 +4,9 @@
 /app/*
   X-Robots-Tag: noindex, nofollow
   Cache-Control: no-cache
+
+# HSTS (audit Semrush du 29/11/2026) : le site ne sert que du HTTPS, on le dit
+# aux navigateurs pour un an. Sans includeSubDomains ni preload, volontairement :
+# ce sont les deux options difficiles à retirer.
+/*
+  Strict-Transport-Security: max-age=31536000
