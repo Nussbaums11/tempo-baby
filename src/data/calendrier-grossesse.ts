@@ -280,6 +280,7 @@ export const phases: Phase[] = [
         toTerm: -42,
         when: 'À partir de 6 semaines avant le terme',
         source: SP_CONGE_MAT,
+        article: 'conge-maternite',
       },
       {
         id: 'conge-paternite-prevenir',
