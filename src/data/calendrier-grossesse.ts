@@ -123,6 +123,7 @@ export const phases: Phase[] = [
         from: sa(5),
         to: sa(15, 6),
         when: 'Dès la grossesse confirmée',
+        article: 'comment-choisir-sa-maternite',
       },
     ],
   },
